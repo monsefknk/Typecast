@@ -1,0 +1,14 @@
+{
+  "order_id": 10482,
+  "created_at": "2026-12-16T09:41:00Z",
+  "status": "shipped",
+  "total": 54.9,
+  "customer": { "id": "6F9619FF-8B86-D011-B42D-00C04FC964FF", "name": "Ana López", "email": "ana@example.com", "phone": null },
+  "items": [
+    { "sku": "MUG-01", "name": "Stoneware mug", "qty": 2, "price": 12 },
+    { "sku": "TEA-07", "name": "Sencha, 100 g", "qty": 1, "price": 30.9, "gift_wrap": true }
+  ],
+  "tracking_url": "https://track.example.com/1Z999",
+  "notes": [],
+  "default": false
+}
