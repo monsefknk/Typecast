@@ -1,5 +1,6 @@
 # Typecast 🪄 — JSON in, Swift `Codable` out
 
+[![CI](https://github.com/monsefknk/Typecast/actions/workflows/ci.yml/badge.svg)](https://github.com/monsefknk/Typecast/actions/workflows/ci.yml)
 ![Swift 6](https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white)
 ![macOS](https://img.shields.io/badge/macOS-13%2B-black?logo=apple)
 ![No dependencies in core](https://img.shields.io/badge/core-zero%20dependencies-brightgreen)
